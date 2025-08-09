@@ -1,0 +1,102 @@
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #f8f5f2;
+}
+
+.hero {
+    background-image: url('IMG-20250809-WA0054.jpg');
+    background-repeat:  no-repeat;
+    background-position:  center;
+    background-size: cover;
+    height: 594px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn-coffee {
+    background-color: #6f4e37;
+    color: white;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.btn-coffee:hover {
+    background-color: #56392d;
+    transform: scale(1.05);
+}
+
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.about-hero {
+    background: linear-gradient(0deg, rgba(0,0,0,0.55), rgba(0,0,0,0.25)); 
+    background-image: url('coff.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:  center;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+.about-img {
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.feature-card {
+    background-color: #a5570ed3;
+    border-radius: 12px;
+}
+
+.creator-avatar {
+    width: 70px;
+    height: 70px;
+    background-image: url('coffee2.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.navbar .navbar-brand {
+    color: #6f4e37;
+}
+.navbar .nav-link.active {
+    font-weight: 600;
+    color: #6f4e37;
+}
+@media (max-width: 576px) {
+    .about-hero { height: 30vh; }
+    .hero h1 { font-size: 2rem; }
+}
